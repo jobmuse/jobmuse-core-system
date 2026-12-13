@@ -1,0 +1,27 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionBackup
+pom.xml.next
+release.properties
+.mvn/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+application-local.yml
+application-local.properties
